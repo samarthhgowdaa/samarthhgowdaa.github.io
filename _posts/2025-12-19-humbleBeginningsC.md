@@ -3,7 +3,7 @@ title: Humble Beginnings - C
 date: 2025-12-19 09:22:00 +0530
 categories: [Humble Beginnings, C]
 tags: [programming, hello-world, story]
-description: The learning journey of C - Post 0
+description: A learning journey - Post 0
 image:
   path: /assets/img/covers/cProgramming.png
   alt: Cover image
