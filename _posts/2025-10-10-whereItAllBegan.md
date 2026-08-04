@@ -1,6 +1,6 @@
 ---
 title: Where It All Began!
-date: 2025-10-09
+date: 2025-10-10
 categories: [Electronics, Arduino]
 tags: [arduino, micro-controller]
 comments: true
