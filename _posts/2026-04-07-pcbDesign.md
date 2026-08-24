@@ -19,7 +19,7 @@ I was always curious when the YouTubers I subscribed to, designed their own circ
 
 ## The Search
 
-Where to learn? What particular tools to use? Resources? Data sheets? Are you saying that just drawing the circuit is not enough?! And what hell is Gerber? The information I was getting from the internet was too overwhelming, and where to start was the main question. 
+Where to learn? What particular tools to use? Resources? Data sheets? Are you saying that just drawing the circuit is not enough?! And what hell is Gerber? The information I was getting from the internet was too overwhelming, and where to start, what to refer was the main question, I mean two questions. 
 
 >He who is everywhere is Nowhere -Seneca
 {: .prompt-tip}
