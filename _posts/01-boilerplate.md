@@ -13,6 +13,11 @@ math: true
 mermaid: true
 comments: true
 ---
+bundle update
+bundle update jekyll-theme-chirpy
+bundle info jekyll-theme-chirpy
+bundle exec jekyll serve --host 0.0.0.0
+
 <a href="" target="_blank" rel="noopener noreferrer"> Text </a> //ctrl + . to define the links into short forms
 
 or 
